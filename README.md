@@ -38,6 +38,15 @@ bun bin/claudesk.mjs --no-open # run the CLI entry without opening a browser
 
 The CI workflow runs on branch pushes, pull requests, and merge queue checks. It uses Bun 1.3.14, installs from the frozen lockfile with lifecycle scripts disabled, and runs the TypeScript check above. Dependency review runs separately.
 
+## Manual smoke test
+
+Start the dev server with the command above. Open the configured URL and use a disposable OpenCode session.
+
+- Verify the sidebar lists repositories and existing sessions. Launch a session and submit a prompt.
+- Confirm messages stream as the agent runs and that the permission prompt handles both Allow and Deny.
+- Switch between two sessions and check that each retains its own messages. Stop a running session, then send a follow-up after a completed run and verify that it resumes.
+- Check the browser console and network panel for unexpected errors.
+
 ## Notes
 
 - Requires Bun and an OpenCode setup with authenticated provider credentials.
