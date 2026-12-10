@@ -1,5 +1,5 @@
 [install]
-# Seven days in seconds, matching the npm/pnpm age protections in .npmrc.
-minimumReleaseAge = 604800
+# 24 hours in seconds, matching the npm/pnpm age protections in .npmrc.
+minimumReleaseAge = 86400
 # Disable lifecycle scripts for the project and all dependencies.
 ignoreScripts = true
