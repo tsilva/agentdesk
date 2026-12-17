@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="maestro" width="512" />
+  <img src="logo.png" alt="AgentDesk logo" width="512" />
   <br />
   <!-- repo-tagline:start -->
   <strong>🖥️ Interactive dashboard for launching and managing OpenCode agents ⚡</strong>
